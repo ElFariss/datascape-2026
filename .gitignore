@@ -1,0 +1,11 @@
+# Competition data, calibration inputs, and local run artifacts stay untracked.
+datasets/*
+!datasets/.gitkeep
+standalone_dinov3_fusion_outputs/
+eda_report/
+
+# Notebook and Python runtime files.
+.ipynb_checkpoints/
+notebook/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
