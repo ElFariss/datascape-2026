@@ -3,10 +3,12 @@
 ## Achievement
 
 <p align="center">
-  <img src="assets/achievement-datascape-juara-1.png" alt="Tembok Ratapan Solo, Universitas Brawijaya, juara 1 cabang Data Mining DATASCAPE" width="100%">
+  <img src="assets/penghargaan-datascape-1.png" alt="Sertifikat Penghargaan Juara 1 DATASCAPE 2026 Data Mining - Muhammad Faris El Hakim (Tembok Ratapan Solo, Universitas Brawijaya)" width="32%">
+  <img src="assets/penghargaan-datascape-2.png" alt="Sertifikat Penghargaan Juara 1 DATASCAPE 2026 Data Mining - Taqiyudin Miftah Adn (Tembok Ratapan Solo, Universitas Brawijaya)" width="32%">
+  <img src="assets/penghargaan-datascape-3.png" alt="Sertifikat Penghargaan Juara 1 DATASCAPE 2026 Data Mining - Aditya Akbar (Tembok Ratapan Solo, Universitas Brawijaya)" width="32%">
 </p>
 
-**Tembok Ratapan Solo won first place in the Data Mining branch of DATASCAPE 2026.** The award and team affiliation are shown in the certificate graphic above.
+**Tembok Ratapan Solo won first place in the Data Mining branch of DATASCAPE 2026.** The award and team affiliation are shown in the award certificates above.
 
 ## Project at a Glance
 
@@ -14,7 +16,7 @@ This project classifies package photos into **Aman**, **Rusak**, and **Lainnya**
 
 The classifier combines pretrained DINOv3 ConvNeXt-Small and ViT-B/16 features. LoRA adapts the final blocks of both backbones, and a small fusion head produces the three class scores. Image-specific preprocessing applies denoising, contrast enhancement, or sharpening only when training-derived image quality checks meet the corresponding gates.
 
-The repository includes the report notebook, the two supplied project images, and reproduction instructions. It does **not** include competition photos, calibration CSVs, pretrained weights, or saved training checkpoints. The RBF calibration targets are historical submission predictions, not official test labels; see [Reproducibility](REPRODUCIBILITY.md) and the limitations below before interpreting the reported results.
+The repository includes the report notebook, the project images, and reproduction instructions. It does **not** include competition photos, calibration CSVs, pretrained weights, or saved training checkpoints. The RBF calibration targets are historical submission predictions, not official test labels; see [Reproducibility](REPRODUCIBILITY.md) and the limitations below before interpreting the reported results.
 
 ## Classification Task
 
@@ -62,7 +64,7 @@ Other limits include the manually reviewed examples covering only a subset of im
 | Path | Description |
 | --- | --- |
 | [notebook/Tembok Ratapan Solo_Notebook_Datascape.ipynb](notebook/Tembok%20Ratapan%20Solo_Notebook_Datascape.ipynb) | Indonesian technical report, data audit, full training workflow, validation, and calibrated prediction export. |
-| [assets/](assets/) | The DATASCAPE achievement graphic and supplied dual-backbone architecture illustration. |
+| [assets/](assets/) | The DATASCAPE achievement certificates and supplied dual-backbone architecture illustration. |
 | [datasets/](datasets/) | Empty local-only location for the input package; private data and generated outputs are ignored by Git. |
 | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | Input contract, environment setup, model access, and run instructions. |
 | [requirements.txt](requirements.txt) | Python dependencies; the PyTorch and TorchVision CUDA build matches the recorded notebook runtime. |
