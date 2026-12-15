@@ -1,5 +1,9 @@
 # Tembok Ratapan Solo — DATASCAPE 2026 Package Condition Classification
 
+<p align="center">
+  <img src="assets/pipeline-overview.gif" alt="DATASCAPE 2026 Pipeline Overview" width="100%">
+</p>
+
 ## Achievement
 
 <p align="center">
